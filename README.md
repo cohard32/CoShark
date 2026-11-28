@@ -9,7 +9,9 @@
 <p align="center"><sub>Windows 10 / 11 · 64 bit · ücretsiz · Türkçe<br>Görseller ve video örnek verilerle hazırlanmıştır.</sub></p>
 
 <!-- video-baslangic -->
-<p align="center"><a href="https://github.com/cohard32/CoShark/releases/tag/v1.0.0"><img src="gorseller/video-kapak.png" alt="CoShark tanıtım videosu (38 saniye, sessiz)" width="100%"></a></p>
+
+https://github.com/user-attachments/assets/e14fc077-98ea-4d34-8fcd-4a99b9b17e72
+
 <!-- video-bitis -->
 
 <br>
